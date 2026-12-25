@@ -117,7 +117,7 @@ Content produced with the local stack lives outside this repo:
 
 Posts about the lab and what it produces, with an index in [blog/](blog/):
 
-- [Running LLMs at home with a Tesla P40: chronicle of a beautiful mess](blog/corriendo-llms-tesla-p40.md)
+- [Correr LLMs en tu casa con una Tesla P40: crónica de un quilombo hermoso](blog/corriendo-llms-tesla-p40.md)
 - [From the first video to a local studio: 8-bit music and thumbnails with local models](blog/from-first-video-to-a-local-studio.md)
 
 ## References

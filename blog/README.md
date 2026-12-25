@@ -4,7 +4,7 @@ Long-form posts about the local lab, what it produces and the decisions behind i
 
 | Date | Post | Topic |
 | --- | --- | --- |
-| 2026-09-20 | [Running LLMs at home with a Tesla P40: chronicle of a beautiful mess](corriendo-llms-tesla-p40.md) | Hardware, drivers, CUDA, benchmarks and the cluster |
+| 2026-09-20 | [Correr LLMs en tu casa con una Tesla P40: crónica de un quilombo hermoso](corriendo-llms-tesla-p40.md) | Hardware, drivers, CUDA, benchmarks and the cluster |
 | 2026-11-21 | [From the first video to a local studio: 8-bit music and thumbnails with local models](from-first-video-to-a-local-studio.md) | melodias8bit, audio.cpp, ACE-Step and melodias-studio |
 
 ## Publishing
